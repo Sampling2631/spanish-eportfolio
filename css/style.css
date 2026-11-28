@@ -48,6 +48,7 @@ main {
   justify-content: center;
 }
 main div {
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -55,6 +56,12 @@ main div {
 main embed {
     width: 100%;
     height: 100vh;
+}
+main details {
+    width: 100%;
+}
+main details summary {
+    text-align: center;
 }
 
 img {
